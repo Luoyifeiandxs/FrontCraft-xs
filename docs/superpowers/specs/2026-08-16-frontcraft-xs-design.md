@@ -293,6 +293,8 @@ FrontCraft-xs/
 
 ## 14. MVP 范围与实施阶段
 
+实施期采用 `multi-agent-coding` 技能编排，技术规格与子 agent 工作约定见 `doc/tech-spec.md`，需求与验收标准见 `doc/requirements.md`。
+
 | 阶段 | 内容 | 验收标准 |
 | --- | --- | --- |
 | 第一阶段 MVP | 客户端骨架、dsh 桥接、硬编码路由、六步向导、SQLite 基础表、A 流程（接口解析 → 生成 → 基础测试） | 导入 OpenAPI / Postman / Markdown，生成 React 对接代码，跑通 mock 测试，出交付包 |
