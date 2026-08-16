@@ -1,0 +1,15 @@
+.superpowers/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+logs/
+data/
+.idea/
+.vscode/
+.frontcraft/
+*.sqlite
+*.sqlite3
+*.db
