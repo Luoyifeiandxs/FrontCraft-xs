@@ -1,0 +1,11 @@
+name: delivery
+display_name: 最小交付包预设
+description: 交付包默认内容：生成代码、接口说明、基础测试报告与可核对流水单。
+version: 0.1.0
+config:
+  archive_root: code
+  include_interface_guide: true
+  include_test_report: true
+  include_manifest: true
+  fail_on_missing_generated_file: true
+  fail_on_missing_test_run: true

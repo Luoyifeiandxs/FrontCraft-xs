@@ -1,0 +1,15 @@
+name: frontcraft-xs
+version: 0.1.0
+description: FrontCraft-xs dsh bundle
+kind: plugin
+min_dsh_version: ">=0.1.0"
+mounts:
+  agents:
+    source: agents
+    target: agents
+  tools:
+    source: tools
+    target: tools
+  presets:
+    source: presets
+    target: presets

@@ -1,0 +1,11 @@
+name: testing
+display_name: 基础测试预设
+description: 生成代码基础测试默认配置：mock 开启、真实 API 关闭、浏览器使用 Edge headless。
+version: 0.1.0
+config:
+  mock: true
+  real_api: false
+  browser:
+    channel: msedge
+    headless: true
+  install_browser: false
